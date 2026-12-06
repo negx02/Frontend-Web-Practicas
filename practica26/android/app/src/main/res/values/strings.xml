@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mi Credencial</string>
+    <string name="title_activity_main">Mi Credencial</string>
+    <string name="package_name">mx.itson.credencial</string>
+    <string name="custom_url_scheme">mx.itson.credencial</string>
+</resources>
